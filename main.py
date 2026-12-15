@@ -7,6 +7,9 @@ the deploy itself, it is the two unsupervised days that follow, with
 production as the babysitter and your phone as the emergency contact.
 
 Deterministic, standard library only, no network, no randomness.
+The line is 109 characters, inside the 140-character gate, and the
+punchline lands last on purpose: production is bad enough, but the
+phone number is what ruins the weekend.
 """
 
 import os
